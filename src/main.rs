@@ -3,6 +3,7 @@ use std::{
     ops::Index,
     ops::{Add, AddAssign, Div, DivAssign, Mul, MulAssign, Neg},
 };
+type Point3 = Vec3;
 
 struct Vec3 {
     x: f64,
