@@ -6,6 +6,8 @@ fn main() {
 
     for j in 0..image_height {
         for i in 0..image_width {
+            eprint!("\rScanlines remaining: {:3}", image_height - j);
+
             let r: f32 = i as f32 / image_width as f32;
             let g: f32 = j as f32 / image_height as f32;
             let b: f32 = 0.0;
@@ -17,4 +19,6 @@ fn main() {
             println!("{ir} {ig} {ib}");
         }
     }
+
+    eprintln!("\rDone.                    ");
 }
