@@ -1,0 +1,6 @@
+P3
+2 2 # dimensions
+255 # max RGB color value
+# makes 4 squares with given colors
+255 0 0    0 255 0
+0 0 255    255 255 255
