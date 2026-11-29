@@ -5,6 +5,7 @@ use std::{
 };
 type Point3 = Vec3;
 
+#[derive(Clone, Copy, Debug)]
 struct Vec3 {
     x: f64,
     y: f64,
@@ -41,16 +42,6 @@ impl Vec3 {
             x: self.x / self.clone().length(),
             y: self.y / self.clone().length(),
             z: self.z / self.clone().length(),
-        }
-    }
-}
-
-impl Clone for Vec3 {
-    fn clone(&self) -> Self {
-        Self {
-            x: self.x.clone(),
-            y: self.y.clone(),
-            z: self.z.clone(),
         }
     }
 }
