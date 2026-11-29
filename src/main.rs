@@ -10,8 +10,8 @@ struct Vec3 {
 }
 
 impl Vec3 {
-    fn new(x: f64, y: f64, z: f64) {
-        Self { x, y, z };
+    fn new(x: f64, y: f64, z: f64) -> Self {
+        Self { x, y, z }
     }
 
     fn length(self) -> f64 {
