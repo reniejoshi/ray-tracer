@@ -1,6 +1,7 @@
 use std::{
     fmt::{Display, Formatter, Result},
-    ops::{Add, Div, Mul},
+    ops::Index,
+    ops::{Add, AddAssign, Div, DivAssign, Mul, MulAssign, Neg},
 };
 
 struct Vec3 {
@@ -53,7 +54,68 @@ impl Clone for Vec3 {
     }
 }
 
-impl Add for Vec3 {
+impl Neg for Vec3 {
+    type Output = Self;
+
+    fn neg(self) -> Self {
+        Self {
+            x: -self.x,
+            y: -self.y,
+            z: -self.z,
+        }
+    }
+}
+
+impl Index<usize> for Vec3 {
+    type Output = f64;
+
+    fn index(&self, index: usize) -> &Self::Output {
+        match index {
+            0 => &self.x,
+            1 => &self.y,
+            2 => &self.z,
+            _ => panic!("Index out of bounds for Vec3 :|"),
+        }
+    }
+}
+
+impl Add<f64> for Vec3 {
+    type Output = Self;
+
+    fn add(self, scalar: f64) -> Self {
+        Self {
+            x: self.x + scalar,
+            y: self.y + scalar,
+            z: self.z + scalar,
+        }
+    }
+}
+
+impl Mul<f64> for Vec3 {
+    type Output = Self;
+
+    fn mul(self, scalar: f64) -> Self {
+        Self {
+            x: self.x * scalar,
+            y: self.y * scalar,
+            z: self.z * scalar,
+        }
+    }
+}
+
+impl Div<f64> for Vec3 {
+    type Output = Self;
+
+    fn div(self, scalar: f64) -> Self {
+        Self {
+            x: self.x / scalar,
+            y: self.y / scalar,
+            z: self.z / scalar,
+        }
+    }
+}
+
+impl Add<Vec3> for Vec3 {
     type Output = Self;
 
     fn add(self, other: Self) -> Self {
@@ -65,7 +127,7 @@ impl Add for Vec3 {
     }
 }
 
-impl Mul for Vec3 {
+impl Mul<Vec3> for Vec3 {
     type Output = Self;
 
     fn mul(self, other: Self) -> Self {
@@ -77,7 +139,7 @@ impl Mul for Vec3 {
     }
 }
 
-impl Div for Vec3 {
+impl Div<Vec3> for Vec3 {
     type Output = Self;
 
     fn div(self, other: Self) -> Self {
@@ -86,6 +148,30 @@ impl Div for Vec3 {
             y: self.y / other.y,
             z: self.z / other.z,
         }
+    }
+}
+
+impl AddAssign for Vec3 {
+    fn add_assign(&mut self, other: Self) {
+        self.x += other.x;
+        self.y += other.y;
+        self.z += other.z;
+    }
+}
+
+impl MulAssign for Vec3 {
+    fn mul_assign(&mut self, other: Self) {
+        self.x *= other.x;
+        self.y *= other.y;
+        self.z *= other.z;
+    }
+}
+
+impl DivAssign for Vec3 {
+    fn div_assign(&mut self, other: Self) {
+        self.x /= other.x;
+        self.y /= other.y;
+        self.z /= other.z;
     }
 }
 
