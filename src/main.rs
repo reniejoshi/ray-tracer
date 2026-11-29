@@ -38,11 +38,7 @@ impl Vec3 {
     }
 
     fn unit_vector(&self) -> Self {
-        Self {
-            x: self.x / self.clone().length(),
-            y: self.y / self.clone().length(),
-            z: self.z / self.clone().length(),
-        }
+        self.div(self.length())
     }
 }
 
