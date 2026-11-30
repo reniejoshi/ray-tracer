@@ -7,5 +7,6 @@ cargo run > renders/image.ppm
 ```
 Example renders:
 
-<img src="docs/image1.png" style="vertical-align: top;" />
-<img src="docs/image2.png" style="vertical-align: top;" />
+<img src="docs/first-ppm-image.png" style="vertical-align: top;" />
+<img src="docs/blue-to-white-gradient.png" style="vertical-align: top;" />
+<img src="docs/mauve-sphere-on-blue-to-white-gradient.png" style="vertical-align: top;" />
