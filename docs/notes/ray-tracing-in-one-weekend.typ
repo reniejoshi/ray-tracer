@@ -118,3 +118,8 @@ $bold("Geometric Meaning of the Discriminant")$
 - Negative $(lt 0)$: No intersections (ray misses the sphere).
 
 #image("../figures/ray-sphere-intersection-results.jpg", width: 50%)
+
+=== 5.2 Creating Our First Raytraced Image
+By hardcoding that math into our program, we can place a sphere at $z=−1.0$ and then color mauve any pixel that intersects it.
+
+Note: This code doesn't yet distinguish between $z=-1.0$ and $z=1.0$
