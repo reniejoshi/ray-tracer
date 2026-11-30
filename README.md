@@ -19,19 +19,19 @@ cargo run > renders/image.ppm
 
 First PPM Image
 
-<img src="docs/first-ppm-image.png" />
+<img src="docs/images/first-ppm-image.png" />
 
 Blue to White Gradient
 
-<img src="docs/blue-to-white-gradient.png" />
+<img src="docs/images/blue-to-white-gradient.png" />
 
 Mauve Sphere on Blue to White Gradient
 
-<img src="docs/mauve-sphere-on-blue-to-white-gradient.png" />
+<img src="docs/images/mauve-sphere-on-blue-to-white-gradient.png" />
 
 Sphere Color According to its Normal Vectors
 
-<img src="docs/sphere-colored-according-to-its-normal-vectors.png" />
+<img src="docs/images/sphere-colored-according-to-its-normal-vectors.png" />
 
 ### To-Do
 
