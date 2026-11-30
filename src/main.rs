@@ -14,7 +14,7 @@ fn hit_sphere(center: Point3, radius: f64, r: Ray) -> bool {
 
 fn ray_color(r: Ray) -> Color {
     if hit_sphere(Point3::new(0.0, 0.0, -1.0), 0.5, r) {
-        return Color::new(202.0, 158.0, 230.0);
+        return Color::new(202.0 / 255.0, 158.0 / 255.0, 230.0 / 255.0);
     }
 
     let unit_direction = r.direction.unit_vector();
