@@ -1,11 +1,11 @@
 # Ray Tracer
 Implementation of Peter Shirley's RTIOW and RTTNW books in Rust (WIP)
 
-### PPM Image Generator
 To run:
 ```bash
 cargo run > renders/image.ppm
 ```
-Example output:
+Example renders:
 
-<img src="docs/image.png" alt="PPM Image">
+<img src="docs/image1.png" style="vertical-align: top;" />
+<img src="docs/image2.png" style="vertical-align: top;" />
