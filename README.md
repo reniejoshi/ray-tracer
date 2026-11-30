@@ -4,10 +4,17 @@ Implementation of [Peter Shirley's RTIOW and RTTNW books](https://raytracing.git
 ### Resources
 
 - [raytracing.github.io repository](https://github.com/RayTracing/raytracing.github.io/)
-- [Ray Tracing In One Weekend book](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
-- [Ray Tracing The Following Week book](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
+- [Ray Tracing In One Weekend book](https://raytracing.github.io/books/RayTracingInOneWeekend.html) (WIP)
+- [Ray Tracing The Following Week book](https://raytracing.github.io/books/RayTracingTheNextWeek.html) (not started)
 
 Inspiration: [nukkeldev/rtftwatfwir](https://github.com/nukkeldev/rtftwatfwir/)
+
+### Notes
+
+My personal notes from the ray tracing books:
+
+- [Ray Tracing In One Weekend notes](docs/notes/ray-tracing-in-one-weekend.pdf) (WIP)
+- Ray Tracing The Following Week notes (TBR)
 
 ### Running
 

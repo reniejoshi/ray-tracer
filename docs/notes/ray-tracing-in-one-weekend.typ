@@ -1,7 +1,7 @@
 #set page(paper: "a4", margin: 2.5cm)
 #set text(font: "Liberation Sans", size: 11pt)
 
-= Ray Tracing in One Weekend Notes
+= Ray Tracing In One Weekend Notes
 
 == 4. Rays, a Simple Camera, and Background
 
