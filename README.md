@@ -23,3 +23,33 @@ Mauve Sphere on Blue to White Gradient
 Sphere Color According to its Normal Vectors
 
 <img src="docs/sphere-colored-according-to-its-normal-vectors.png" />
+
+### To-Do
+
+- [x] Foundations & Output
+    - [x] PPM image format generation and file streaming (Write)
+    - [x] Custom Vec3 math library (operators, dot product, cross product, unit vectors)
+    - [x] Ray struct and point evaluation (at)
+
+- [x] Basic Rendering
+    - [x] Camera setup and viewport calculations
+    - [x] Background color gradient (blue-to-white linear interpolation)
+
+- [x] Geometry & Shading
+    - [x] Sphere intersection logic (quadratic formula solution)
+    - [x] Surface normal vectors and normal-mapped shading
+
+- [ ] Scene Architecture & Antialiasing
+    - [ ] Multi-object support (Hittable trait and HittableList)
+    - [ ] Multi-sample antialiasing (MSAA) for smooth edges
+- [ ] Materials
+    - [ ] Lambertian (diffuse) materials with random scatter
+    - [ ] Metal (reflective) materials with fuzziness
+    - [ ] Dielectric (glass) materials with refraction and Schlick approximation
+
+- [ ] Camera Enhancements
+    - [ ] Positionable camera (FOV, look-from, look-at)
+    - [ ] Defocus blur (depth of field)
+
+- [ ] Final Scene
+    - [ ] The full cover scene with random small spheres and big glass/metal spheres
