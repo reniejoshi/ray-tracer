@@ -116,3 +116,5 @@ $bold("Geometric Meaning of the Discriminant")$
 - Positive $(gt 0)$: Two intersection points (ray enters and exits).
 - Zero $(= 0)$: One intersection point (ray grazes the surface).
 - Negative $(lt 0)$: No intersections (ray misses the sphere).
+
+#image("../figures/ray-sphere-intersection-results.jpg", width: 50%)
