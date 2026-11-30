@@ -10,3 +10,4 @@ Example renders:
 <img src="docs/first-ppm-image.png" style="vertical-align: top;" />
 <img src="docs/blue-to-white-gradient.png" style="vertical-align: top;" />
 <img src="docs/mauve-sphere-on-blue-to-white-gradient.png" style="vertical-align: top;" />
+<img src="docs/sphere-colored-according-to-its-normal-vectors.png" style="vertical-align: top;" />
