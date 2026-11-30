@@ -75,3 +75,44 @@ color ray_color(const ray& r) {
 }
 ```
 This produces a blue-to-white gradient depending on ray Y coordinate
+
+== 5. Adding a Sphere
+
+=== 5.1 Ray-Sphere Intersection
+
+$bold("Sphere Equation")$
+- *Centered at Origin:*
+  $ x^2 + y^2 + z^2 = r^2 $
+  - On surface: $= r^2$
+  - Inside: $< r^2$
+  - Outside: $> r^2$
+
+- *Arbitrary Center $C = (C_x, C_y, C_z)$:*
+  $ (C_x - x)^2 + (C_y - y)^2 + (C_z - z)^2 = r^2 $
+
+$bold("Vector Form")$
+- Vector from point $P$ to center $C$: $(C - P)$
+- Using the dot product property:
+  $ (C - P) \cdot (C - P) = r^2 $
+
+$bold("Intersecting a Ray and a Sphere")$
+- Ray equation:
+  $ P(t) = Q + t d $
+- Substitute ray into sphere equation:
+  $ (C - (Q + t d)) \cdot (C - (Q + t d)) = r^2 $
+- Group terms by powers of $t$:
+  $ t^2 (d \cdot d) - 2t d \cdot (C - Q) + (C - Q) \cdot (C - Q) - r^2 = 0 $
+
+$bold("Quadratic Formula & Solutions")$
+- Formatted as a standard quadratic equation $a t^2 + b t + c = 0$:
+  - $a = d \cdot d$
+  - $b = -2 d \cdot (C - Q)$
+  - $c = (C - Q) \cdot (C - Q) - r^2$
+
+- Solved using the quadratic formula:
+  $ t = frac(-b \pm sqrt(b^2 - 4 a c), 2a) $
+
+$bold("Geometric Meaning of the Discriminant")$
+- Positive $(gt 0)$: Two intersection points (ray enters and exits).
+- Zero $(= 0)$: One intersection point (ray grazes the surface).
+- Negative $(lt 0)$: No intersections (ray misses the sphere).
