@@ -1,8 +1,8 @@
 use std::{
     fmt::{Display, Formatter, Result},
-    ops::{Add, AddAssign, Div, DivAssign, Index, IndexMut, Mul, MulAssign, Neg},
+    ops::{Add, AddAssign, Div, DivAssign, Index, IndexMut, Mul, MulAssign, Neg, Sub, SubAssign},
 };
-type Point3 = Vec3;
+pub type Point3 = Vec3;
 
 #[derive(Clone, Copy, Debug)]
 pub struct Vec3 {
@@ -89,6 +89,18 @@ impl Add<f64> for Vec3 {
     }
 }
 
+impl Sub<f64> for Vec3 {
+    type Output = Self;
+
+    fn sub(self, scalar: f64) -> Self {
+        Self {
+            x: self.x - scalar,
+            y: self.y - scalar,
+            z: self.z - scalar,
+        }
+    }
+}
+
 impl Mul<f64> for Vec3 {
     type Output = Self;
 
@@ -125,6 +137,18 @@ impl Add<Vec3> for Vec3 {
     }
 }
 
+impl Sub<Vec3> for Vec3 {
+    type Output = Self;
+
+    fn sub(self, other: Self) -> Self {
+        Self {
+            x: self.x - other.x,
+            y: self.y - other.y,
+            z: self.z - other.z,
+        }
+    }
+}
+
 impl Mul<Vec3> for Vec3 {
     type Output = Self;
 
@@ -154,6 +178,14 @@ impl AddAssign for Vec3 {
         self.x += other.x;
         self.y += other.y;
         self.z += other.z;
+    }
+}
+
+impl SubAssign for Vec3 {
+    fn sub_assign(&mut self, other: Self) {
+        self.x -= other.x;
+        self.y -= other.y;
+        self.z -= other.z;
     }
 }
 
