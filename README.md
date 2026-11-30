@@ -1,5 +1,5 @@
 # Ray Tracer
-Implementation of Peter Shirley's RTIOW and RTTNW books in Rust (WIP)
+Implementation of [Peter Shirley's RTIOW and RTTNW books](https://raytracing.github.io/) in Rust (WIP)
 
 To run:
 ```bash
