@@ -1,7 +1,12 @@
 # Ray Tracer
 Implementation of [Peter Shirley's RTIOW and RTTNW books](https://raytracing.github.io/) in Rust (WIP)
 
-To run:
+Resource: [raytracing.github.io repository](https://github.com/RayTracing/raytracing.github.io/)
+
+Inspiration: [nukkeldev/rtftwatfwir](https://github.com/nukkeldev/rtftwatfwir/)
+
+### Running
+
 ```bash
 cargo run > renders/image.ppm
 ```
