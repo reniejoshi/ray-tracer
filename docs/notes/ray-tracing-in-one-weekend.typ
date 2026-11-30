@@ -1,5 +1,5 @@
 #set page(paper: "a4", margin: 2.5cm)
-#set text(font: "Liberation Sans", size: 11pt)
+#set text(font: "Inter", size: 11pt)
 
 = Ray Tracing In One Weekend Notes
 
