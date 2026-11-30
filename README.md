@@ -19,8 +19,14 @@ My personal notes from the ray tracing books:
 
 ### Running
 
+Ray tracer:
 ```bash
 cargo run > renders/image.ppm
+```
+
+Typst RTIOW notes recompile on save:
+```bash
+./watch-docs.sh
 ```
 
 ### Example renders
