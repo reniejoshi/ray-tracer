@@ -1,7 +1,11 @@
 # Ray Tracer
 Implementation of [Peter Shirley's RTIOW and RTTNW books](https://raytracing.github.io/) in Rust (WIP)
 
-Resource: [raytracing.github.io repository](https://github.com/RayTracing/raytracing.github.io/)
+### Resources
+
+- [raytracing.github.io repository](https://github.com/RayTracing/raytracing.github.io/)
+- [Ray Tracing In One Weekend book](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+- [Ray Tracing The Following Week book](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
 
 Inspiration: [nukkeldev/rtftwatfwir](https://github.com/nukkeldev/rtftwatfwir/)
 
