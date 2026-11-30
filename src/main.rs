@@ -3,8 +3,10 @@ mod ray;
 mod vec3;
 use crate::{color::Color, ray::Ray, vec3::Point3, vec3::Vec3};
 
-fn ray_color(_r: Ray) -> Color {
-    Color::new(0.0, 0.0, 0.0)
+fn ray_color(r: Ray) -> Color {
+    let unit_direction = r.direction.unit_vector();
+    let a = 0.5 * (unit_direction.y + 1.0);
+    Color::new(1.0, 1.0, 1.0) * (1.0 - a) + Color::new(0.5, 0.7, 1.0) * a
 }
 
 fn main() {

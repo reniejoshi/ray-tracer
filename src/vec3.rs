@@ -36,7 +36,7 @@ impl Vec3 {
         }
     }
 
-    fn unit_vector(self) -> Self {
+    pub fn unit_vector(self) -> Self {
         self.div(self.length())
     }
 }
