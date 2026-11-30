@@ -11,5 +11,5 @@ pub fn write_color<W: Write>(out: &mut W, pixel_color: Color) {
     let gbyte: i64 = (255.999 * g) as i64;
     let bbyte: i64 = (255.999 * b) as i64;
 
-    writeln!(out, "{} {} {}", rbyte, gbyte, bbyte);
+    let _ = writeln!(out, "{} {} {}", rbyte, gbyte, bbyte);
 }

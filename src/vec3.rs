@@ -21,7 +21,7 @@ impl Vec3 {
     }
 
     const fn length_squared(self) -> f64 {
-        return self.x * self.x + self.y * self.y + self.z * self.z;
+        self.x * self.x + self.y * self.y + self.z * self.z
     }
 
     fn dot(self, other: Self) -> f64 {
