@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+
+STAGED_FILES=$(git diff --cached --name-only --diff-filter=ACM)
+
+if ! printf '%s\n' "$STAGED_FILES" | grep -qE '\.(rs|toml|lock)$'; then
+    exit 0
+fi
+
+MODIFIED=0
+
+if ! cargo clippy --workspace --all-targets -- -D warnings >/dev/null 2>&1; then
+    cargo clippy --fix --allow-dirty --allow-staged --workspace --all-targets || true
+
+    if ! cargo clippy --workspace --all-targets -- -D warnings; then
+        echo "Clippy check failed. Fix the warnings above before committing."
+        exit 1
+    fi
+
+    MODIFIED=1
+fi
+
+if ! cargo fmt --all -- --check; then
+    cargo fmt --all
+    MODIFIED=1
+fi
+
+if [ "$MODIFIED" -eq 1 ]; then
+    printf '%s\n' "$STAGED_FILES" | while IFS= read -r file; do
+        git add -- "$file"
+    done
+fi
